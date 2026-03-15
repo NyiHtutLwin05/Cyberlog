@@ -1,0 +1,4 @@
+# Cyber Log Analyzer dependencies
+matplotlib>=3.7.0
+plotly>=5.18.0
+pandas>=2.0.0
